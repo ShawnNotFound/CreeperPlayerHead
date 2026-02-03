@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "playerhead",
+  "version": "${version}",
+  "name": "Player Head Drops",
+  "description": "Drops a player's head when they are killed by a charged creeper.",
+  "authors": [
+    "PlayerHead"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.playerhead.PlayerHeadMod"
+    ]
+  },
+  "mixins": [
+    "playerhead.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
